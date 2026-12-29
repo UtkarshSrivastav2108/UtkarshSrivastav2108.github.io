@@ -1,0 +1,207 @@
+{
+ "walkFrames": 32,
+ "idleStart": 40,
+ "idleFrames": 64,
+ "fps": 30,
+ "source": "Microsoft Rocketbox (MIT)",
+ "people": [
+  {
+   "name": "kurta_man",
+   "height": 1.73,
+   "stride": 1.147,
+   "speed": 0.96,
+   "idle": 11.7,
+   "tris": [
+    7292,
+    1148
+   ],
+   "verts": 4517,
+   "drift_mm": 0.7,
+   "recorded": 1.15,
+   "dev": 0.009,
+   "ground": [
+    -0.001,
+    0.001,
+    -0.0,
+    0.0
+   ],
+   "kb": 468
+  },
+  {
+   "name": "sari_woman",
+   "height": 1.6,
+   "stride": 0.951,
+   "speed": 0.63,
+   "idle": 11.2,
+   "tris": [
+    11638,
+    1122
+   ],
+   "verts": 7021,
+   "drift_mm": 2.7,
+   "recorded": 1.22,
+   "dev": 0.045,
+   "ground": [
+    -0.002,
+    0.001,
+    -0.0,
+    0.0
+   ],
+   "kb": 549
+  },
+  {
+   "name": "shirt_man",
+   "height": 1.75,
+   "stride": 1.333,
+   "speed": 1.25,
+   "idle": 15.5,
+   "tris": [
+    7364,
+    1124
+   ],
+   "verts": 4482,
+   "drift_mm": 1.9,
+   "recorded": 1.38,
+   "dev": 0.031,
+   "ground": [
+    -0.004,
+    0.003,
+    -0.0,
+    0.0
+   ],
+   "kb": 477
+  },
+  {
+   "name": "salwar_woman",
+   "height": 1.62,
+   "stride": 1.381,
+   "speed": 1.15,
+   "idle": 10.0,
+   "tris": [
+    6992,
+    1121
+   ],
+   "verts": 4372,
+   "drift_mm": 1.9,
+   "recorded": 1.36,
+   "dev": 0.044,
+   "ground": [
+    -0.005,
+    0.003,
+    -0.0,
+    0.0
+   ],
+   "kb": 494
+  },
+  {
+   "name": "school_girl",
+   "height": 1.36,
+   "stride": 1.182,
+   "speed": 0.96,
+   "idle": 15.5,
+   "tris": [
+    6870,
+    1150
+   ],
+   "verts": 4210,
+   "drift_mm": 2.1,
+   "recorded": 1.29,
+   "dev": 0.027,
+   "ground": [
+    -0.003,
+    0.003,
+    -0.0,
+    0.0
+   ],
+   "kb": 535
+  },
+  {
+   "name": "labourer",
+   "height": 1.7,
+   "stride": 0.996,
+   "speed": 0.64,
+   "idle": 10.0,
+   "tris": [
+    7108,
+    1150
+   ],
+   "verts": 4282,
+   "drift_mm": 1.5,
+   "recorded": 1.02,
+   "dev": 0.029,
+   "ground": [
+    -0.003,
+    0.003,
+    -0.0,
+    0.0
+   ],
+   "kb": 600
+  },
+  {
+   "name": "elder_man",
+   "height": 1.66,
+   "stride": 1.046,
+   "speed": 0.71,
+   "idle": 15.5,
+   "tris": [
+    6842,
+    1150
+   ],
+   "verts": 4090,
+   "drift_mm": 2.6,
+   "recorded": 1.11,
+   "dev": 0.024,
+   "ground": [
+    -0.001,
+    0.001,
+    -0.0,
+    0.0
+   ],
+   "kb": 481
+  },
+  {
+   "name": "kurti_woman",
+   "height": 1.64,
+   "stride": 1.456,
+   "speed": 1.18,
+   "idle": 15.5,
+   "tris": [
+    8276,
+    1095
+   ],
+   "verts": 5274,
+   "drift_mm": 2.7,
+   "recorded": 1.51,
+   "dev": 0.053,
+   "ground": [
+    -0.005,
+    0.005,
+    -0.0,
+    0.0
+   ],
+   "kb": 543
+  },
+  {
+   "name": "captain",
+   "height": 1.74,
+   "stride": 1.287,
+   "speed": 1.21,
+   "idle": 11.7,
+   "tris": [
+    7084,
+    1150
+   ],
+   "verts": 4341,
+   "drift_mm": 3.6,
+   "recorded": 1.44,
+   "dev": 0.065,
+   "ground": [
+    -0.002,
+    0.002,
+    -0.0,
+    0.0
+   ],
+   "kb": 518
+  }
+ ]
+}
